@@ -1,6 +1,6 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { routing } from "@/i18n/routing";
+import { housewarmingLocales } from "@/i18n/routing";
 import styles from "./housewarming.module.css";
 
 export default async function LangSwitch() {
@@ -9,7 +9,7 @@ export default async function LangSwitch() {
 
   return (
     <nav className={styles.langSwitch} aria-label={t("switchLabel")}>
-      {routing.locales.map((locale) => (
+      {housewarmingLocales.map((locale) => (
         <Link
           key={locale}
           href="/housewarming"

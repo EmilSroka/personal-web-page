@@ -92,7 +92,81 @@
     "kicker": "epilog",
     "line": "Brzeska nie pozuje. Brzeska tylko patrzy."
   },
+  "Company": {
+    "metaTitle": "The Capybara Labs · spokojne, ręcznie rysowane aplikacje",
+    "metaDescription": "The Capybara Labs to studio programistyczne Emila Sroki z Warszawy. Twórca Jam Today, spokojnego, ręcznie rysowanego timera pomodoro.",
+    "kicker": "Małe studio programistyczne · Warszawa",
+    "titleA": "The Capybara",
+    "titleB": "Labs",
+    "lede": "Robimy spokojne, ręcznie rysowane aplikacje, które szanują Twoją uwagę. Bez serii do zerwania, bez wyrzutów, bez krzyku.",
+    "note": "powoli i spokojnie, jak kapibara",
+    "capybaraAlt": "Ręcznie rysowana kapibara drzemie z małą pomarańczą na głowie",
+    "product": {
+      "kicker": "Właśnie się smaży",
+      "name": "Jam Today",
+      "tagline": "Dżem dziś, nie jutro.",
+      "body": "Łagodny timer pomodoro dla każdego, komu najtrudniej zacząć. Każde skupienie wyhodowuje warzywo, a każde warzywo wpada do szklanego słoika.",
+      "iconAlt": "Ikona aplikacji Jam Today: trzy uśmiechnięte warzywa w szklanym słoiku",
+      "jarAlt": "Ręcznie rysowany szklany słoik, do którego wpadają marchewka, pomidor i truskawka",
+      "soon": "Już wkrótce",
+      "ios": "iPhone i iPad",
+      "android": "Android",
+      "privacy": "Polityka prywatności",
+      "terms": "Regulamin",
+      "features": {
+        "focus": {
+          "title": "Skupienie hoduje warzywo",
+          "body": "Nastaw timer i pracuj. W tym czasie rośnie warzywo, a potem wpada do rysowanego słoika."
+        },
+        "pantry": {
+          "title": "Spiżarnia",
+          "body": "Pełne słoiki trafiają na półki Spiżarni: przytulna historia, która tylko rośnie."
+        },
+        "market": {
+          "title": "Targ",
+          "body": "Za monety zdobyte skupieniem kupisz tematyczne słoiki i półki."
+        },
+        "time": {
+          "title": "Twój czas",
+          "body": "Spokojne spojrzenie wstecz na to, gdzie podział się dzień."
+        },
+        "pauses": {
+          "title": "Pauzy",
+          "body": "Krótka, życzliwa pauza, zanim otworzy się rozpraszająca aplikacja."
+        }
+      }
+    },
+    "about": {
+      "kicker": "Kto za tym stoi",
+      "title": "Jedna osoba, jedna kapibara",
+      "body": "The Capybara Labs to jednoosobowa działalność gospodarcza Emila Sroki, programisty z Warszawy. Każda aplikacja jest tu projektowana i budowana, powoli i starannie."
+    },
+    "legal": {
+      "title": "Dane firmy",
+      "legalName": "Pełna nazwa",
+      "tradeName": "Nazwa handlowa",
+      "form": "Forma prawna",
+      "formValue": "Jednoosobowa działalność gospodarcza",
+      "owner": "Właściciel",
+      "address": "Adres",
+      "country": "Polska",
+      "contact": "Kontakt",
+      "duns": "D-U-N-S"
+    }
+  },
+  "JamLegal": {
+    "kicker": "Jam Today",
+    "privacyTitle": "Polityka prywatności",
+    "termsTitle": "Regulamin",
+    "soon": "Już wkrótce",
+    "privacyBody": "Pełna polityka prywatności Jam Today pojawi się tutaj przed premierą aplikacji.",
+    "termsBody": "Pełny regulamin Jam Today pojawi się tutaj przed premierą aplikacji.",
+    "publisher": "Jam Today tworzy THE CAPYBARA LABS BY EMIL SROKA.",
+    "contact": "Masz pytania? Napisz na <email>srokaemil@gmail.com</email>.",
+    "back": "The Capybara Labs"
+  },
   "Lang": {
+    "en": "EN",
     "pl": "PL",
     "uk": "UA",
     "ar": "AR",

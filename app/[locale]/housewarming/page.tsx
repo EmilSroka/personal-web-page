@@ -9,6 +9,16 @@ import LangSwitch from "./LangSwitch";
 import Carousel from "./Carousel";
 import RsvpForm from "./RsvpForm";
 import styles from "./housewarming.module.css";
+import { redirect } from "@/i18n/navigation";
+import { housewarmingLocales } from "@/i18n/routing";
+import { hasLocale } from "next-intl";
+
+// `en` is a company-pages-only locale: send it to the Polish invitation.
+function guardLocale(locale: string) {
+  if (!hasLocale(housewarmingLocales, locale)) {
+    redirect({ href: "/housewarming", locale: "pl" });
+  }
+}
 
 // External links referenced from the numbered Features section. Kept in this
 // file because they don't translate — only the surrounding copy does.
@@ -52,6 +62,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  guardLocale(locale);
   const t = await getTranslations({ locale, namespace: "Hero" });
   return { title: `${t("title")} ${t("titleAccent")}` };
 }
@@ -79,6 +90,7 @@ export default async function Page({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  guardLocale(locale);
   setRequestLocale(locale);
   const t = await getTranslations();
   const gifts = await listGifts();

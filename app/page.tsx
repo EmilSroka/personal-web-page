@@ -56,6 +56,12 @@ export default function Home() {
           </span>
         </button>
       )}
+      <a
+        href="/capybara-labs"
+        className="absolute bottom-4 right-4 z-10 rounded-full bg-white/85 px-4 py-2 text-sm font-semibold text-black shadow-lg backdrop-blur hover:bg-white transition-colors"
+      >
+        The Capybara Labs →
+      </a>
     </div>
   );
 }
