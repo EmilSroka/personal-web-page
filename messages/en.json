@@ -1,0 +1,83 @@
+{
+  "Company": {
+    "metaTitle": "The Capybara Labs · calm, hand-drawn apps",
+    "metaDescription": "The Capybara Labs is the software studio of Emil Sroka in Warsaw, Poland. Maker of Jam Today, a calm, hand-drawn pomodoro timer.",
+    "kicker": "A small software studio · Warsaw",
+    "titleA": "The Capybara",
+    "titleB": "Labs",
+    "lede": "We make calm, hand-drawn apps that are kind to your attention. No streaks to break, no guilt, nothing that shouts.",
+    "note": "slow & steady, like a capybara",
+    "capybaraAlt": "A hand-drawn capybara napping with a little orange on its head",
+    "product": {
+      "kicker": "Now brewing",
+      "name": "Jam Today",
+      "tagline": "Jam today, not tomorrow.",
+      "body": "A gentle pomodoro timer for anyone who finds starting the hardest part. Every focus grows a veggie, and every veggie tumbles into a glass jar.",
+      "iconAlt": "The Jam Today app icon: three smiling veggies in a glass jar",
+      "jarAlt": "A hand-drawn glass jar with a carrot, a tomato and a strawberry falling in",
+      "soon": "Coming soon",
+      "ios": "iPhone & iPad",
+      "android": "Android",
+      "privacy": "Privacy policy",
+      "terms": "Terms of use",
+      "features": {
+        "focus": {
+          "title": "Focus grows a veggie",
+          "body": "Set the timer and work. A veggie grows while you do, then drops into a hand-drawn jar."
+        },
+        "pantry": {
+          "title": "The Pantry",
+          "body": "Full jars go up on the Pantry shelves: a cozy history that only ever grows."
+        },
+        "market": {
+          "title": "The Market",
+          "body": "Coins earned by focusing buy themed jars and shelves."
+        },
+        "time": {
+          "title": "Your time",
+          "body": "A quiet look back at where the day went."
+        },
+        "pauses": {
+          "title": "Pauses",
+          "body": "A short, kind pause before a distracting app opens."
+        }
+      }
+    },
+    "about": {
+      "kicker": "Who's behind it",
+      "title": "One person, one capybara",
+      "body": "The Capybara Labs is the sole proprietorship of Emil Sroka, a software engineer in Warsaw. Every app is designed and built here, slowly and with care."
+    },
+    "legal": {
+      "title": "Company details",
+      "legalName": "Legal name",
+      "tradeName": "Trade name",
+      "form": "Legal form",
+      "formValue": "Sole proprietorship (jednoosobowa działalność gospodarcza)",
+      "owner": "Owner",
+      "address": "Address",
+      "country": "Poland",
+      "contact": "Contact",
+      "duns": "D-U-N-S"
+    }
+  },
+  "JamLegal": {
+    "kicker": "Jam Today",
+    "privacyTitle": "Privacy policy",
+    "termsTitle": "Terms of use",
+    "soon": "Coming soon",
+    "privacyBody": "The full privacy policy for Jam Today will be published here before the app launches.",
+    "termsBody": "The full terms of use for Jam Today will be published here before the app launches.",
+    "publisher": "Jam Today is made by THE CAPYBARA LABS BY EMIL SROKA.",
+    "contact": "Questions in the meantime? Write to <email>srokaemil@gmail.com</email>.",
+    "back": "The Capybara Labs"
+  },
+  "Lang": {
+    "en": "EN",
+    "pl": "PL",
+    "uk": "UA",
+    "ar": "AR",
+    "he": "HE",
+    "switchLabel": "Page language"
+  }
+}

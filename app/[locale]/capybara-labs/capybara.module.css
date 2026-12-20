@@ -1,0 +1,720 @@
+/*
+  The Capybara Labs — company page + Jam Today legal stubs.
+  Warm paper, grain, ink; same fonts as the housewarming page
+  (Fraunces display, Hanken body, Caveat for hand-written notes).
+  Light and dark follow the system.
+*/
+
+/* ============================================== */
+/* PAGE ROOT + ATMOSPHERE                           */
+/* ============================================== */
+.page {
+  --paper: #f5ecd8;
+  --card: #fbf6e9;
+  --ink: #1d160c;
+  --ink-soft: #4b3e2c;
+  --ink-faint: rgba(29, 22, 12, 0.14);
+  --accent: oklch(51.4% 0.222 16.935);
+  --leaf: #4d7a3f;
+  --glass: #6f9fb8;
+  --glass-wash: rgba(111, 159, 184, 0.18);
+  --tape: #e0d3a8;
+  --shadow: rgba(40, 28, 10, 0.16);
+
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: clip;
+  font-family: var(--font-hanken), system-ui, sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse 900px 420px at 85% -5%, rgba(255, 214, 170, 0.55) 0%, transparent 65%),
+    radial-gradient(ellipse 800px 380px at 5% 30%, rgba(184, 214, 196, 0.45) 0%, transparent 65%),
+    radial-gradient(ellipse 900px 420px at 90% 70%, rgba(214, 190, 222, 0.30) 0%, transparent 65%),
+    var(--paper);
+}
+
+@media (prefers-color-scheme: dark) {
+  .page {
+    --paper: #17130d;
+    --card: #221c13;
+    --ink: #f3ead6;
+    --ink-soft: #cbbd9f;
+    --ink-faint: rgba(243, 234, 214, 0.14);
+    --accent: oklch(72% 0.15 25);
+    --leaf: #9cc08a;
+    --glass: #8db8cf;
+    --glass-wash: rgba(141, 184, 207, 0.16);
+    --tape: #6b5f3c;
+    --shadow: rgba(0, 0, 0, 0.45);
+
+    background:
+      radial-gradient(ellipse 900px 420px at 85% -5%, rgba(170, 110, 60, 0.22) 0%, transparent 65%),
+      radial-gradient(ellipse 800px 380px at 5% 30%, rgba(70, 110, 90, 0.22) 0%, transparent 65%),
+      radial-gradient(ellipse 900px 420px at 90% 70%, rgba(90, 70, 120, 0.20) 0%, transparent 65%),
+      var(--paper);
+  }
+}
+
+/* paper grain */
+.page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.28;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.1  0 0 0 0 0.08  0 0 0 0 0.05  0 0 0 0.55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+.page > * {
+  position: relative;
+  z-index: 1;
+}
+
+.page a {
+  color: inherit;
+}
+
+/* ============================================== */
+/* TOP BAR                                          */
+/* ============================================== */
+.topbar {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-fraunces), serif;
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+
+.wordmarkCapy {
+  width: 44px;
+  height: auto;
+}
+
+.langSwitch {
+  display: flex;
+  padding: 4px;
+  gap: 2px;
+  background: color-mix(in oklab, var(--card) 70%, transparent);
+  border: 1px solid var(--ink-faint);
+  border-radius: 12px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.langPill {
+  padding: 5px 11px;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+  text-decoration: none;
+  border-radius: 8px;
+  transition: color 0.18s ease, background 0.18s ease;
+}
+
+.page .langPill:hover {
+  color: var(--ink);
+}
+
+.page .langPillActive,
+.page .langPillActive:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* ============================================== */
+/* SHARED BITS                                      */
+/* ============================================== */
+.kicker,
+.sectionKicker {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0;
+}
+
+.sectionKicker {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.stamp {
+  display: inline-block;
+  font-family: var(--font-caveat), cursive;
+  font-size: 26px;
+  line-height: 1;
+  color: var(--accent);
+  padding: 6px 14px 8px;
+  border: 2px solid currentColor;
+  border-radius: 10px 14px 9px 13px;
+  transform: rotate(-4deg);
+}
+
+/* ============================================== */
+/* HERO                                             */
+/* ============================================== */
+.hero {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 56px 24px 72px;
+  display: grid;
+  gap: 40px;
+  align-items: center;
+}
+
+@media (min-width: 880px) {
+  .hero {
+    grid-template-columns: 1.15fr 0.85fr;
+    padding-top: 88px;
+    padding-bottom: 104px;
+  }
+}
+
+.title {
+  font-family: var(--font-fraunces), serif;
+  font-variation-settings: "SOFT" 100, "opsz" 144;
+  font-weight: 600;
+  font-size: clamp(54px, 10vw, 118px);
+  line-height: 0.9;
+  letter-spacing: -0.035em;
+  margin: 18px 0 0;
+}
+
+.title em {
+  font-style: italic;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.lede {
+  font-size: clamp(18px, 2.2vw, 21px);
+  line-height: 1.6;
+  color: var(--ink-soft);
+  max-width: 34em;
+  margin: 26px 0 0;
+}
+
+.heroArt {
+  position: relative;
+  margin: 0 auto;
+  width: min(100%, 420px);
+  padding-top: 24px;
+}
+
+.pond {
+  position: absolute;
+  inset-inline: -4%;
+  bottom: -10%;
+  width: 108%;
+  height: auto;
+  fill: var(--glass-wash);
+  stroke: var(--glass);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.ripple {
+  fill: none;
+  stroke-width: 2.5;
+  opacity: 0.7;
+}
+
+.capy {
+  position: relative;
+  display: block;
+  width: 86%;
+  height: auto;
+  margin: 0 auto;
+  filter: drop-shadow(0 10px 14px var(--shadow));
+  animation: bob 5.5s ease-in-out infinite;
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-5px) rotate(-1deg); }
+}
+
+.note {
+  position: absolute;
+  top: -18px;
+  inset-inline-start: -6px;
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  font-family: var(--font-caveat), cursive;
+  font-size: 24px;
+  line-height: 1;
+  color: var(--leaf);
+  transform: rotate(-5deg);
+  white-space: nowrap;
+}
+
+.noteArrow {
+  order: 2;
+  width: 46px;
+  height: 32px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transform: translateY(18px);
+}
+
+[dir="rtl"] .noteArrow {
+  transform: translateY(18px) scaleX(-1);
+}
+
+/* ============================================== */
+/* PRODUCT — a jam-jar label card                   */
+/* ============================================== */
+.product {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px 24px 96px;
+}
+
+.label {
+  position: relative;
+  display: grid;
+  gap: 32px;
+  padding: 40px 28px 36px;
+  background: var(--card);
+  border-radius: 22px 26px 20px 28px;
+  box-shadow:
+    0 24px 48px var(--shadow),
+    0 4px 10px var(--shadow),
+    inset 0 0 0 1px var(--ink-faint);
+}
+
+/* masking tape, echoing the housewarming page */
+.label::before {
+  content: "";
+  position: absolute;
+  top: -13px;
+  inset-inline-end: 44px;
+  width: 104px;
+  height: 26px;
+  background: var(--tape);
+  opacity: 0.85;
+  transform: rotate(3deg);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.16);
+}
+
+/* stitched inner border */
+.label::after {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1.5px dashed var(--ink-faint);
+  border-radius: 14px 18px 12px 20px;
+  pointer-events: none;
+}
+
+@media (min-width: 880px) {
+  .label {
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 56px;
+    padding: 56px 56px 52px;
+    align-items: center;
+  }
+}
+
+/* -- the jar scene -- */
+.jarScene {
+  position: relative;
+  width: min(72%, 300px);
+  aspect-ratio: 720 / 979;
+  margin: 40px auto 0;
+}
+
+.jar {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+}
+
+.veg {
+  position: absolute;
+  width: 52%;
+  height: auto;
+  z-index: 1;
+  animation: drop 1.1s cubic-bezier(0.34, 1.3, 0.64, 1) both;
+}
+
+.vegTomato {
+  inset-inline-start: 6%;
+  bottom: 4%;
+  transform: rotate(-8deg);
+  animation-delay: 0.15s;
+}
+
+.vegCarrot {
+  inset-inline-end: 2%;
+  bottom: 12%;
+  transform: rotate(18deg);
+  animation-delay: 0.4s;
+}
+
+/* still falling: hovers above the jar mouth */
+.vegStrawberry {
+  width: 36%;
+  inset-inline-start: 30%;
+  top: -22%;
+  z-index: 3;
+  transform: rotate(-14deg);
+  animation: drop 1.1s cubic-bezier(0.34, 1.3, 0.64, 1) 0.7s both, sway 4s ease-in-out 1.8s infinite;
+}
+
+@media (prefers-color-scheme: dark) {
+  .jar {
+    filter: brightness(0) invert(0.88) sepia(0.35) hue-rotate(160deg) saturate(1.6);
+  }
+}
+
+@keyframes drop {
+  from { translate: 0 -160%; opacity: 0; }
+  40% { opacity: 1; }
+  to { translate: 0 0; opacity: 1; }
+}
+
+@keyframes sway {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -8px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .veg,
+  .vegStrawberry,
+  .capy {
+    animation: none;
+  }
+}
+
+/* -- the copy -- */
+.appHead {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.appIcon {
+  width: 84px;
+  height: 84px;
+  border-radius: 22px;
+  flex: none;
+  box-shadow: 0 8px 18px var(--shadow), 0 0 0 1px var(--ink-faint);
+}
+
+.appName {
+  font-family: var(--font-fraunces), serif;
+  font-variation-settings: "SOFT" 100, "opsz" 144;
+  font-weight: 600;
+  font-size: clamp(38px, 5vw, 54px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+
+.tagline {
+  font-family: var(--font-caveat), cursive;
+  font-size: 26px;
+  line-height: 1.1;
+  color: var(--accent);
+  margin: 6px 0 0;
+}
+
+.productLede {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin: 24px 0 0;
+  max-width: 38em;
+}
+
+.featureList {
+  list-style: none;
+  padding: 0;
+  margin: 28px 0 0;
+  display: grid;
+  gap: 18px 28px;
+}
+
+@media (min-width: 640px) {
+  .featureList {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.feature {
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  column-gap: 12px;
+  row-gap: 2px;
+}
+
+.featureDot {
+  grid-row: 1 / span 2;
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+  fill: var(--glass-wash);
+  stroke: var(--glass);
+  stroke-width: 2;
+}
+
+.feature:nth-child(2n) .featureDot {
+  fill: color-mix(in oklab, var(--accent) 18%, transparent);
+  stroke: var(--accent);
+}
+
+.feature:nth-child(3n) .featureDot {
+  fill: color-mix(in oklab, var(--leaf) 22%, transparent);
+  stroke: var(--leaf);
+}
+
+.feature h3 {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.feature p {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.availability {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.platform {
+  font-weight: 700;
+  font-size: 14px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1.5px solid var(--ink-faint);
+  background: color-mix(in oklab, var(--paper) 60%, transparent);
+}
+
+.productLinks {
+  display: flex;
+  gap: 10px;
+  margin: 22px 0 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.productLinks a,
+.footerLinks a,
+.stubBody a,
+.facts a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.productLinks a:hover,
+.footerLinks a:hover,
+.stubBody a:hover,
+.facts a:hover {
+  color: var(--accent);
+}
+
+/* ============================================== */
+/* ABOUT                                            */
+/* ============================================== */
+.about {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px 24px 96px;
+  text-align: center;
+}
+
+.aboutTitle {
+  font-family: var(--font-fraunces), serif;
+  font-variation-settings: "SOFT" 100;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(32px, 5vw, 44px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.aboutBody {
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  margin: 18px 0 0;
+}
+
+.signature {
+  font-family: var(--font-caveat), cursive;
+  font-size: 34px;
+  color: var(--leaf);
+  margin: 14px 0 0;
+  transform: rotate(-3deg);
+}
+
+/* ============================================== */
+/* FOOTER — legal details                           */
+/* ============================================== */
+.footer {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px 40px;
+}
+
+.footerCard {
+  border-top: 1.5px dashed var(--ink-faint);
+  padding-top: 36px;
+}
+
+.footerTitle {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin: 0 0 20px;
+}
+
+.facts {
+  display: grid;
+  gap: 18px 32px;
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .facts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 980px) {
+  .facts {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.facts dt {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  margin-bottom: 4px;
+}
+
+.facts dd {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.facts address {
+  font-style: normal;
+}
+
+.legalName {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.footerBase {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin-top: 32px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.footerLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+.smallPrint {
+  margin: 0;
+}
+
+/* ============================================== */
+/* LEGAL STUBS (/jam-today/privacy, /terms)         */
+/* ============================================== */
+.stub {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 72px 24px 96px;
+}
+
+.stubCard {
+  position: relative;
+  background: var(--card);
+  border-radius: 20px 24px 18px 26px;
+  padding: 44px 32px 36px;
+  box-shadow: 0 20px 40px var(--shadow), inset 0 0 0 1px var(--ink-faint);
+}
+
+.stubCard .sectionKicker {
+  text-align: start;
+  margin-bottom: 10px;
+}
+
+.stubTitle {
+  font-family: var(--font-fraunces), serif;
+  font-variation-settings: "SOFT" 100, "opsz" 144;
+  font-weight: 600;
+  font-size: clamp(36px, 7vw, 52px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin: 0 0 22px;
+}
+
+.stubBody {
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin: 18px 0 0;
+}
+
+.backLink {
+  display: inline-block;
+  margin-top: 28px;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.page .backLink:hover {
+  color: var(--accent);
+}
