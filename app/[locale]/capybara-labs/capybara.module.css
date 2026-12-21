@@ -1,5 +1,5 @@
 /*
-  The Capybara Labs — company page + Jam Today legal stubs.
+  The Capybara Labs — company page + Jam Today legal pages.
   Warm paper, grain, ink; same fonts as the housewarming page
   (Fraunces display, Hanken body, Caveat for hand-written notes).
   Light and dark follow the system.
@@ -535,7 +535,6 @@
 
 .productLinks a,
 .footerLinks a,
-.stubBody a,
 .facts a {
   text-decoration: underline;
   text-decoration-thickness: 1px;
@@ -544,7 +543,6 @@
 
 .productLinks a:hover,
 .footerLinks a:hover,
-.stubBody a:hover,
 .facts a:hover {
   color: var(--accent);
 }
@@ -669,25 +667,35 @@
 }
 
 /* ============================================== */
-/* LEGAL STUBS (/jam-today/privacy, /terms)         */
+/* LEGAL PAGES (/jam-today/privacy, /terms, …)     */
 /* ============================================== */
-.stub {
-  max-width: 640px;
+.legal {
+  max-width: 820px;
   margin: 0 auto;
-  padding: 72px 24px 96px;
+  padding: 56px 20px 96px;
 }
 
-.stubCard {
+.legalCard {
   position: relative;
   background: var(--card);
   border-radius: 20px 24px 18px 26px;
-  padding: 44px 32px 36px;
+  padding: 44px clamp(20px, 5vw, 56px) 40px;
   box-shadow: 0 20px 40px var(--shadow), inset 0 0 0 1px var(--ink-faint);
 }
 
-.stubCard .sectionKicker {
+.legalCard .sectionKicker {
   text-align: start;
   margin-bottom: 10px;
+}
+
+.legalNote {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: var(--glass-wash);
+  font-size: 15px;
+  line-height: 1.5;
 }
 
 .stubTitle {
@@ -700,13 +708,6 @@
   margin: 0 0 22px;
 }
 
-.stubBody {
-  font-size: 17px;
-  line-height: 1.6;
-  color: var(--ink-soft);
-  margin: 18px 0 0;
-}
-
 .backLink {
   display: inline-block;
   margin-top: 28px;
@@ -717,4 +718,113 @@
 
 .page .backLink:hover {
   color: var(--accent);
+}
+
+/* the legal text itself, rendered from Markdown */
+.prose {
+  font-size: 16.5px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+}
+
+.prose h2 {
+  font-family: var(--font-fraunces), serif;
+  font-variation-settings: "SOFT" 100;
+  font-weight: 600;
+  font-size: clamp(22px, 3.4vw, 28px);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 44px 0 12px;
+  padding-top: 20px;
+  border-top: 1.5px dashed var(--ink-faint);
+}
+
+.prose h3 {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 30px 0 8px;
+}
+
+.prose p,
+.prose ul,
+.prose ol {
+  margin: 12px 0 0;
+}
+
+.prose ul,
+.prose ol {
+  padding-inline-start: 22px;
+}
+
+.prose ul {
+  list-style: disc;
+}
+
+.prose ol {
+  list-style: decimal;
+}
+
+.prose li + li {
+  margin-top: 6px;
+}
+
+.prose li::marker {
+  color: var(--leaf);
+}
+
+.prose strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.prose a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.prose a:hover {
+  color: var(--accent);
+}
+
+.tableScroll {
+  margin: 16px 0 0;
+  overflow-x: auto;
+  border-radius: 12px;
+  box-shadow: inset 0 0 0 1px var(--ink-faint);
+}
+
+.prose table {
+  width: 100%;
+  min-width: 680px;
+  border-collapse: collapse;
+  overflow-wrap: normal;
+  font-size: 14.5px;
+  line-height: 1.5;
+}
+
+.prose th,
+.prose td {
+  min-width: 120px;
+  text-align: start;
+  vertical-align: top;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--ink-faint);
+}
+
+.prose th {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: var(--glass-wash);
+}
+
+.prose tr:last-child td {
+  border-bottom: 0;
 }

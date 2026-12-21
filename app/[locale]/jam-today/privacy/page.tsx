@@ -1,5 +1,5 @@
 import { setRequestLocale } from "next-intl/server";
-import LegalStub, { legalMetadata } from "../LegalStub";
+import LegalPage, { legalMetadata } from "../LegalPage";
 
 export async function generateMetadata({
   params,
@@ -17,5 +17,5 @@ export default async function PrivacyPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <LegalStub kind="privacy" />;
+  return <LegalPage kind="privacy" />;
 }

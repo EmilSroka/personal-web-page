@@ -113,6 +113,7 @@
       "android": "Android",
       "privacy": "Polityka prywatności",
       "terms": "Regulamin",
+      "deleteAccount": "Usuń konto",
       "features": {
         "focus": {
           "title": "Skupienie hoduje warzywo",
@@ -158,12 +159,9 @@
     "kicker": "Jam Today",
     "privacyTitle": "Polityka prywatności",
     "termsTitle": "Regulamin",
-    "soon": "Już wkrótce",
-    "privacyBody": "Pełna polityka prywatności Jam Today pojawi się tutaj przed premierą aplikacji.",
-    "termsBody": "Pełny regulamin Jam Today pojawi się tutaj przed premierą aplikacji.",
-    "publisher": "Jam Today tworzy THE CAPYBARA LABS BY EMIL SROKA.",
-    "contact": "Masz pytania? Napisz na <email>srokaemil@gmail.com</email>.",
-    "back": "The Capybara Labs"
+    "back": "The Capybara Labs",
+    "deleteAccountTitle": "Usuń konto",
+    "englishOnly": "Ta strona jest tylko po angielsku i po polsku."
   },
   "Lang": {
     "en": "EN",

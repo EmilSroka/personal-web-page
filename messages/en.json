@@ -20,6 +20,7 @@
       "android": "Android",
       "privacy": "Privacy policy",
       "terms": "Terms of use",
+      "deleteAccount": "Delete account",
       "features": {
         "focus": {
           "title": "Focus grows a veggie",
@@ -65,12 +66,9 @@
     "kicker": "Jam Today",
     "privacyTitle": "Privacy policy",
     "termsTitle": "Terms of use",
-    "soon": "Coming soon",
-    "privacyBody": "The full privacy policy for Jam Today will be published here before the app launches.",
-    "termsBody": "The full terms of use for Jam Today will be published here before the app launches.",
-    "publisher": "Jam Today is made by THE CAPYBARA LABS BY EMIL SROKA.",
-    "contact": "Questions in the meantime? Write to <email>srokaemil@gmail.com</email>.",
-    "back": "The Capybara Labs"
+    "back": "The Capybara Labs",
+    "deleteAccountTitle": "Delete your account",
+    "englishOnly": "This page is in English and Polish only. Here is the English text."
   },
   "Lang": {
     "en": "EN",
