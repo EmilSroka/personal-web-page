@@ -113,6 +113,7 @@
       "android": "Android",
       "privacy": "Політика конфіденційності",
       "terms": "Умови використання",
+      "deleteAccount": "Видалити акаунт",
       "features": {
         "focus": {
           "title": "Фокус вирощує овоч",
@@ -158,12 +159,9 @@
     "kicker": "Jam Today",
     "privacyTitle": "Політика конфіденційності",
     "termsTitle": "Умови використання",
-    "soon": "Незабаром",
-    "privacyBody": "Повна політика конфіденційності Jam Today з’явиться тут до запуску застосунку.",
-    "termsBody": "Повні умови використання Jam Today з’являться тут до запуску застосунку.",
-    "publisher": "Jam Today створює THE CAPYBARA LABS BY EMIL SROKA.",
-    "contact": "Маєте запитання? Пишіть на <email>srokaemil@gmail.com</email>.",
-    "back": "The Capybara Labs"
+    "back": "The Capybara Labs",
+    "deleteAccountTitle": "Видалення акаунта",
+    "englishOnly": "Ця сторінка доступна лише англійською та польською. Нижче — англійський текст."
   },
   "Lang": {
     "en": "EN",

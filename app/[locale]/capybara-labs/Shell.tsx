@@ -8,7 +8,7 @@ export const COMPANY = {
   legalName: "THE CAPYBARA LABS BY EMIL SROKA",
   tradeName: "The Capybara Labs",
   owner: "Emil Sroka",
-  street: "ul. Ząbkowska 41-54",
+  street: "ul. Ząbkowska 41/54",
   city: "03-736 Warszawa",
   email: "srokaemil@gmail.com",
   duns: "369663170",
@@ -18,7 +18,7 @@ export const COMPANY = {
 const SWITCH_LOCALES = ["en", "pl", "uk", "ar", "he"] as const;
 
 type ShellProps = {
-  href: "/capybara-labs" | "/jam-today/privacy" | "/jam-today/terms";
+  href: "/capybara-labs" | "/jam-today/privacy" | "/jam-today/terms" | "/jam-today/delete-account";
   children: React.ReactNode;
 };
 
@@ -102,6 +102,7 @@ async function LegalFooter() {
           <nav className={styles.footerLinks}>
             <Link href="/jam-today/privacy">Jam Today · {t("product.privacy")}</Link>
             <Link href="/jam-today/terms">Jam Today · {t("product.terms")}</Link>
+            <Link href="/jam-today/delete-account">Jam Today · {t("product.deleteAccount")}</Link>
           </nav>
           <p className={styles.smallPrint}>
             © {new Date().getFullYear()} {COMPANY.legalName} · {t("legal.duns")} {COMPANY.duns}

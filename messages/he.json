@@ -113,6 +113,7 @@
       "android": "Android",
       "privacy": "מדיניות פרטיות",
       "terms": "תנאי שימוש",
+      "deleteAccount": "מחיקת חשבון",
       "features": {
         "focus": {
           "title": "ריכוז מגדל ירק",
@@ -158,12 +159,9 @@
     "kicker": "Jam Today",
     "privacyTitle": "מדיניות פרטיות",
     "termsTitle": "תנאי שימוש",
-    "soon": "בקרוב",
-    "privacyBody": "מדיניות הפרטיות המלאה של Jam Today תפורסם כאן לפני השקת האפליקציה.",
-    "termsBody": "תנאי השימוש המלאים של Jam Today יפורסמו כאן לפני השקת האפליקציה.",
-    "publisher": "את Jam Today יוצרת THE CAPYBARA LABS BY EMIL SROKA.",
-    "contact": "יש שאלות? כתבו אל <email>srokaemil@gmail.com</email>.",
-    "back": "The Capybara Labs"
+    "back": "The Capybara Labs",
+    "deleteAccountTitle": "מחיקת החשבון",
+    "englishOnly": "העמוד זמין באנגלית ובפולנית בלבד. להלן הנוסח האנגלי."
   },
   "Lang": {
     "en": "EN",
