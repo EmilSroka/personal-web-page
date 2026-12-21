@@ -4,7 +4,7 @@
 
 ## 1. Who we are and what these terms cover
 
-Jar ("the app") is provided by **THE CAPYBARA LABS BY EMIL SROKA**, ul. Ząbkowska 41-54, 03-736 Warszawa, Poland, NIP 1133210263, REGON
+Jar ("the app") is provided by **THE CAPYBARA LABS BY EMIL SROKA**, ul. Ząbkowska 41/54, 03-736 Warszawa, Poland, NIP 1133210263, REGON
 545513619 ("we", "us"), contact **srokaemil@gmail.com**. These terms are the agreement between you and us for using the app, its
 backup and its purchases. Our [Privacy Policy](/en/jam-today/privacy) explains what we do with your data.
 

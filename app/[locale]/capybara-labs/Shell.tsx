@@ -8,7 +8,7 @@ export const COMPANY = {
   legalName: "THE CAPYBARA LABS BY EMIL SROKA",
   tradeName: "The Capybara Labs",
   owner: "Emil Sroka",
-  street: "ul. Ząbkowska 41-54",
+  street: "ul. Ząbkowska 41/54",
   city: "03-736 Warszawa",
   email: "srokaemil@gmail.com",
   duns: "369663170",

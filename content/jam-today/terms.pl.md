@@ -4,7 +4,7 @@
 
 ## 1. Kim jesteśmy i czego dotyczy regulamin
 
-Aplikację Jar („aplikacja”) udostępnia **THE CAPYBARA LABS BY EMIL SROKA**, ul. Ząbkowska 41-54, 03-736 Warszawa, NIP 1133210263, REGON
+Aplikację Jar („aplikacja”) udostępnia **THE CAPYBARA LABS BY EMIL SROKA**, ul. Ząbkowska 41/54, 03-736 Warszawa, NIP 1133210263, REGON
 545513619 („my”), kontakt: **srokaemil@gmail.com**. Regulamin to umowa między Tobą a nami o korzystanie z aplikacji, jej kopii
 zapasowej i zakupów. Nasza [Polityka prywatności](/pl/jam-today/privacy) wyjaśnia, co robimy z Twoimi danymi.
 

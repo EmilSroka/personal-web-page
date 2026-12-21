@@ -15,7 +15,7 @@
 
 ## 1. Kim jesteśmy
 
-Administratorem Twoich danych osobowych jest **THE CAPYBARA LABS BY EMIL SROKA**, ul. Ząbkowska 41-54, 03-736 Warszawa,
+Administratorem Twoich danych osobowych jest **THE CAPYBARA LABS BY EMIL SROKA**, ul. Ząbkowska 41/54, 03-736 Warszawa,
 NIP 1133210263, REGON 545513619 („my”). We wszystkich sprawach z tej polityki pisz na **srokaemil@gmail.com**. Nie
 wyznaczyliśmy inspektora ochrony danych; pisz na powyższy adres.
 

@@ -15,7 +15,7 @@
 
 ## 1. Who we are
 
-The controller of your personal data is **THE CAPYBARA LABS BY EMIL SROKA**, ul. Ząbkowska 41-54, 03-736 Warszawa,
+The controller of your personal data is **THE CAPYBARA LABS BY EMIL SROKA**, ul. Ząbkowska 41/54, 03-736 Warszawa,
 Poland, NIP 1133210263, REGON 545513619 ("we", "us"). Write to **srokaemil@gmail.com** about anything in this policy. We
 have not appointed a data protection officer; write to the address above.
 
